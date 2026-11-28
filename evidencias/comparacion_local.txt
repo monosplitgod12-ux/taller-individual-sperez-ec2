@@ -1,0 +1,8 @@
+IGUAL   /salud
+IGUAL   /equipo
+IGUAL   /notas
+IGUAL   /nada
+--- /notas ANTES:
+{"promedio":3.625,"aprobado":true}
+--- /notas DESPUES:
+{"promedio":3.625,"aprobado":true}
